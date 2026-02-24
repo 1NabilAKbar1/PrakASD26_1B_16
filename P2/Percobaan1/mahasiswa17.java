@@ -16,7 +16,7 @@ public class mahasiswa17 {
     void ubahKelas(String kelasBaru) {
         kelas = kelasBaru;
     }
-    void updateKelas(double ipkBaru) {
+    void updateIpk(double ipkBaru) {
         if (ipk >= 0.0 && ipk <= 4.0) {
             ipk = ipkBaru;
         } else {
