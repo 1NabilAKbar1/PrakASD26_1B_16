@@ -12,5 +12,9 @@ public class mahasiswaMain17 {
         mhs1.ubahKelas("TI 1B");
         mhs1.updateIpk(3.75);
         mhs1.tampilkanInformasi();
+
+        mahasiswa17 mhs2 = new mahasiswa17("Anisa Nabila", "2141720160", 3.25, "TI 2L");
+        mhs2.updateIpk(3.30);
+        mhs2.tampilkanInformasi();
     }
 }
