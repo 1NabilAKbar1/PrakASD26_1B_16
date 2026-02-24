@@ -10,7 +10,7 @@ public class mahasiswa17 {
         nama = nm;
         this.nim = nim;
         this.ipk = ipk;
-        kelas = kls;
+        kelas = kls; 
     }
 
     void tampilkanInformasi() {
