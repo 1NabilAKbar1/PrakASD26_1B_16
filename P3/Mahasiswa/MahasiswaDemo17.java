@@ -23,12 +23,7 @@ public class MahasiswaDemo17 {
         }
         
         for (int i = 0; i < 3; i++) {
-            System.out.println("NIM     :" +arrayOfMahasiswa17[i].nim);
-            System.out.println("Nama    :" +arrayOfMahasiswa17[i].nama);
-            System.out.println("Kelas   :" +arrayOfMahasiswa17[i].kelas);
-            System.out.println("IPK     :" +arrayOfMahasiswa17[i].ipk);
-            System.out.println("--------------------------------------");
-
+            arrayOfMahasiswa17[i].cetakInfo();
         }
     }
 }
