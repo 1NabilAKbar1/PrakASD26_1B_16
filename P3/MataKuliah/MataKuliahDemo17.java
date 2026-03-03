@@ -16,7 +16,7 @@ public class MataKuliahDemo17 {
         System.out.print("SKS      :");
         dummy = sc.nextLine();
         sks = Integer.parseInt(dummy);
-        System.out.print("NIM      :");
+        System.out.print("Jumlah Jam      :");
         dummy = sc.nextLine();
         jumlahJam = Integer.parseInt(dummy);
         System.out.println("--------------------------------------");       
