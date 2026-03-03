@@ -40,5 +40,12 @@ public class DosenDemo17 {
             System.out.println("--------------------------------");
             i++;
             }
+
+        DataDosen17 dataDosen = new DataDosen17();
+        dataDosen.dataSemuaDosen(arraDosen17);
+        dataDosen.jumlahDosenPerJenisKelamin(arraDosen17);
+        dataDosen.rerataUsiaDosenPerJenisKelamin(arraDosen17);
+        dataDosen.infoDosenPalingTua(arraDosen17);
+        dataDosen.infoDosenPalingMuda(arraDosen17);
     }
 }
