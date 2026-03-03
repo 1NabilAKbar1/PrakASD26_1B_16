@@ -26,11 +26,7 @@ public class MataKuliahDemo17 {
 
     for (int i = 0; i < 3; i++) {
         System.out.println("Data Matakuliah ke-" +(i+1));
-        System.out.println("Kode        :"+arrayOfMataKuliah17[i].kode);
-        System.out.println("Nama        :"+arrayOfMataKuliah17[i].nama);
-        System.out.println("SKS         :"+arrayOfMataKuliah17[i].sks);
-        System.out.println("Jumlah Jam  :"+arrayOfMataKuliah17[i].jumlahJam);
-         System.out.println("--------------------------------------");       
+        arrayOfMataKuliah17[i].cetakInfo();  
     }
    } 
 }
