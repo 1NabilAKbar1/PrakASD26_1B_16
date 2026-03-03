@@ -6,6 +6,10 @@ public class MataKuliah17 {
     public int sks;
     public int jumlahJam;
 
+    public MataKuliah17(){
+
+    }
+    
     public MataKuliah17(String kode, String nama, int sks, int jumlahJam) {
         this.kode = kode;
         this.nama = nama;
