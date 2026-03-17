@@ -1,4 +1,4 @@
-package P5.Pangkat.Sum;
+package P5.Sum;
 
 public class Sum17 {
     double keuntungan[];

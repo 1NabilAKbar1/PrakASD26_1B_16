@@ -1,4 +1,4 @@
-package P5.Pangkat.Sum;
+package P5.Sum;
 import java.util.Scanner;
 public class MainSum17 {
     public static void main(String[] args) {
