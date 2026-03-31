@@ -15,6 +15,7 @@ public class MahasiswaDemo17 {
         list.tambah(m4);
         list.tambah(m5);
 
+
         System.out.println("Data mahasiswa sebelum sorting: ");
         list.tampil();
 
