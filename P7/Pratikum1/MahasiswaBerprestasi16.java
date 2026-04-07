@@ -34,7 +34,7 @@ Mahasiswa16[] listMhs = new Mahasiswa16[5];
             System.out.println("Data mahasiswa dengan IPK: " +x+ " ditemukan pada indeks " +pos);
         }
         else {
-            System.out.println("Data " +x+ "tidak ditemukan");
+            System.out.println("Data " +x+ " tidak ditemukan");
         }
     }
     void tampilDataSearch(double x, int pos) {
@@ -44,7 +44,7 @@ Mahasiswa16[] listMhs = new Mahasiswa16[5];
             System.out.println("kelas\t : " +listMhs[pos].kelas);
             System.out.println("ipk\t : " +x);
         } else {
-            System.out.println("Data mahasiswa dengan IPK " +x+ "tidak ditemukan");
+            System.out.println("Data mahasiswa dengan IPK " +x+ " tidak ditemukan");
         }
     }
     int findBinarySearch(double cari, int left, int right) {
@@ -53,7 +53,7 @@ Mahasiswa16[] listMhs = new Mahasiswa16[5];
             mid = (right + left)/2;
             if (cari == listMhs[mid].ipk) {
                 return mid;
-            } else if (listMhs[mid].ipk > cari) {
+            } else if (listMhs[mid].ipk < cari) {
                 return findBinarySearch(cari, left, mid-1);
             } else {
                 return findBinarySearch(cari, mid+1, right);
