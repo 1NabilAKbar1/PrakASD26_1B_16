@@ -5,10 +5,10 @@ public class MahasiswaDemo16 {
  public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Masukkan jumlah mahasiswa: ");
-        int jumMhs = 5;
+        int jumMhs = sc.nextInt();
         sc.nextLine();
 
-        MahasiswaBerprestasi16 list = new MahasiswaBerprestasi16();
+        MahasiswaBerprestasi16 list = new MahasiswaBerprestasi16(jumMhs);
         for (int i = 0; i < jumMhs; i++) {
             System.out.println("Data mahasiswa ke-" + (i + 1));
 
@@ -25,7 +25,6 @@ public class MahasiswaDemo16 {
             String ip = sc.nextLine();
             Double ipk = Double.parseDouble(ip);
 
-            Mahasiswa16 m = new Mahasiswa16(nim, nama, kelas, ipk);
             list.tambah(new Mahasiswa16(nim, nama, kelas, ipk));
             System.out.println("--------------------------");
         }
