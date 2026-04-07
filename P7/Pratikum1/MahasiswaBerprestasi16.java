@@ -19,7 +19,6 @@ Mahasiswa16[] listMhs = new Mahasiswa16[5];
         System.out.println("--------------------------");
        }
     }
-
     int sequentialSearching(double cari) {
         int posisi = -1;
         for (int j = 0; j < idx; j++) {
@@ -47,6 +46,20 @@ Mahasiswa16[] listMhs = new Mahasiswa16[5];
         } else {
             System.out.println("Data mahasiswa dengan IPK " +x+ "tidak ditemukan");
         }
+    }
+    int findBinarySearch(double cari, int left, int right) {
+        int mid;
+        if (right >= left) {
+            mid = (right + left)/2;
+            if (cari == listMhs[mid].ipk) {
+                return mid;
+            } else if (listMhs[mid].ipk > cari) {
+                return findBinarySearch(cari, left, mid-1);
+            } else {
+                return findBinarySearch(cari, mid+1, right);
+            }
+        }
+        return -1;
     }
 }
 
