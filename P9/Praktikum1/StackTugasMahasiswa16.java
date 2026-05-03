@@ -56,4 +56,12 @@ public class StackTugasMahasiswa16 {
         }
         System.out.println();
     }
+    public Mahasiswa16 tugasTerbawah() {
+        if (!isEmpty()) {
+            return stack[0];
+        } else {
+            System.out.println("Stack kosong!");
+            return null;
+        }
+    }
 }
