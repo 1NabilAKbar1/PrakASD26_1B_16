@@ -13,6 +13,7 @@ public class MahasiswaDemo16 {
             System.out.println("3. Melihat Tugas Teratas");
             System.out.println("4. Melihat Daftar Tugas");
             System.out.println("5. Melihat Tugas Terbawah");
+            System.out.println("6. Melihat Banyak Tugas Yang Terkumpul");
             System.out.print("Pilih: ");
             pilih = sc.nextInt();
             sc.nextLine();
@@ -57,7 +58,10 @@ public class MahasiswaDemo16 {
                     break;
                 default:
                     System.out.println("Pilihan tidak valid.");
+                case 6:
+                    System.out.println("Jumlah tugas saat ini: " +stack.jumlahTugas());
+                    break;
             } 
-        } while (pilih >= 1 && pilih <= 5 );
+        } while (pilih >= 1 && pilih <= 6 );
     }
 }

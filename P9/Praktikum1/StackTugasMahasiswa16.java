@@ -64,4 +64,7 @@ public class StackTugasMahasiswa16 {
             return null;
         }
     }
+    public int jumlahTugas(){
+        return top + 1;
+    }
 }
