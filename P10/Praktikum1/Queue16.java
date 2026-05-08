@@ -59,6 +59,7 @@ public class Queue16 {
     public void Enqueue(int dt) {
         if (isFull()) {
             System.out.println("Queue sudah penuh");
+            return;
         } else {
             if (isEmpty()) {
                 front = rear = 0;
@@ -73,6 +74,7 @@ public class Queue16 {
         int dt = 0;
         if (isEmpty()) {
             System.out.println("Queue masih kosong");
+            return -1;
         } else {
             dt = data[front];
             size--;
