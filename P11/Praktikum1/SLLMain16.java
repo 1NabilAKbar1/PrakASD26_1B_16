@@ -1,21 +1,28 @@
 package P11.Praktikum1;
-
+import java.util.Scanner;
 public class SLLMain16 {
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
         SingleLinkedList16 sll = new SingleLinkedList16();
+        System.out.print("Masukkan jumlah mahasiswa yang ingin diinput: ");
+        int jumlah = sc.nextInt();
+        sc.nextLine();
 
-        Mahasiswa16 mhs1 = new Mahasiswa16("24212200", "Alvaro", "1A", 4.0);
-        Mahasiswa16 mhs2 = new Mahasiswa16("23212201", "Bimon", "2B", 3.8);
-        Mahasiswa16 mhs3 = new Mahasiswa16("22212202", "Cintia", "3C", 3.5);
-        Mahasiswa16 mhs4 = new Mahasiswa16("21212203", "Dirga", "4D", 3.6);
+        for (int i = 0; i < jumlah; i++) {
+            System.out.println("--- Input Data Mahasiswa ke-" + (i + 1) + " ---");
+            System.out.print("NIM   : ");
+            String nim = sc.nextLine();
+            System.out.print("Nama  : ");
+            String nama = sc.nextLine();
+            System.out.print("Kelas : ");
+            String kelas = sc.nextLine();
+            System.out.print("IPK   : ");
+            double ipk = sc.nextDouble();
+            sc.nextLine();
 
-        sll.print();
-        sll.addFirst(mhs4);
-        sll.print();
-        sll.addLast(mhs1);
-        sll.print();
-        sll.insertAfter("Dirga", mhs3);
-        sll.insertAt(2, mhs2);
+            Mahasiswa16 mhs = new Mahasiswa16(nim, nama, kelas, ipk);
+            sll.addLast(mhs);
+        }
         sll.print();
     }
 }
