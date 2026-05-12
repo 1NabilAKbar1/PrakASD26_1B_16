@@ -56,7 +56,7 @@ public class DoubleLingkedList16 {
     }
     public void print() {
         if (isEmpty()) {
-            System.out.println("Linked List masih kosong");
+            System.out.println("Linked List masih kosong!");
             return;
         }
         Node16 current = head;
