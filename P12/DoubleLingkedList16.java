@@ -81,6 +81,8 @@ public class DoubleLingkedList16 {
             System.out.println("Lingked List Kosong");
             return;
         }
+        System.out.println("Data yang dihapus adalah data ");
+        head.data.tampil();
         if (head == tail) {
             head = tail = null;
         } else {
@@ -92,9 +94,11 @@ public class DoubleLingkedList16 {
         if (isEmpty()) {
             System.out.println("Lingked List Kosong");
             return;
-        } 
+        }
+        System.out.println("Data yang dihapus adalah data ");
+        tail.data.tampil();
         if (head == tail) {
-            head = tail =null;
+            head = tail = null;
         } else {
             tail = tail.prev;
             tail.next = null;
