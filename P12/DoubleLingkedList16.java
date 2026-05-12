@@ -65,4 +65,15 @@ public class DoubleLingkedList16 {
             current = current.next;
         }
     }
+    public void printReverse() {
+        if (isEmpty()) {
+            System.out.println("Linked List masih kosong!");
+            return;
+        } 
+        Node16 current = tail;
+        while (current != null) {
+        current.data.tampil();
+        current = current.prev;
+        }
+    }
 }

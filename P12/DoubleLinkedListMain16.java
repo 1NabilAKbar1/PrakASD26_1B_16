@@ -26,6 +26,7 @@ public class DoubleLinkedListMain16 {
             System.out.println("4. Hapus Data di Awal");
             System.out.println("5. Hapus Data di Akhir");
             System.out.println("6. Tampilkan Data");
+            System.out.println("7. Tampilkan Data dari Belakang");
             System.out.println("0. Keluar");
             System.out.print("Pilih menu: ");
             pilih = sc.nextInt();
@@ -52,6 +53,9 @@ public class DoubleLinkedListMain16 {
                     break;
                 case 6:
                     list.print();
+                    break;
+                case 7:
+                    list.printReverse();
                     break;
                 default:
                     System.out.println("Menu tidak valid.");
