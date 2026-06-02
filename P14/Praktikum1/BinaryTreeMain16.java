@@ -36,5 +36,19 @@ public class BinaryTreeMain16 {
         bst.delete(3.57);
         System.out.println("\nDafter semua mahasiswa setelah penghapusan 1 mahasiswa (in order traversal): ");
         bst.traverseInOrder(bst.root);
+
+        System.out.println("Add Rekursif");
+        bst.root = bst.addRekursif(bst.root,new Mahasiswa16("244160000", "Feno", "F", 3.67));
+        System.out.println("In Order Traversal");
+        bst.traverseInOrder(bst.root);
+
+        System.out.print("\nIPK paling kecil: ");
+        bst.cariMinIPK();
+
+        System.out.print("\nIPK paling besar: ");
+        bst.cariMaxIPK();
+
+        System.out.println("Mahasiswa dengan IPK di atas 3.50");
+        bst.tampilMahasiswaIPKdiAtas(bst.root, 3.50);
     }
 }

@@ -163,5 +163,65 @@ public class BinaryTree16 {
             }
         }
     }
+
+    public Node16 addRekursif(Node16 current, Mahasiswa16 mahasiswa) {
+        if (current == null) {
+            return new Node16(mahasiswa);
+        }
+
+        if (mahasiswa.ipk < current.mahasiswa.ipk) {
+            current.left = addRekursif(current.left, mahasiswa);
+        } else if (mahasiswa.ipk > current.mahasiswa.ipk) {
+            current.right = addRekursif(current.right, mahasiswa);
+        }
+
+        return current;
+    }
+
+    public void cariMinIPK() {
+        if (root == null) {
+            System.out.println("Tree kosong");
+            return;
+        }
+
+        Node16 current = root;
+
+        while (current.left != null) {
+            current = current.left;
+        }
+
+        System.out.println("Mahasiswa dengan IPK Minimum:");
+        current.mahasiswa.tampilkanInformasi();
+    }
+
+    public void cariMaxIPK() {
+        if (root == null) {
+            System.out.println("Tree kosong");
+            return;
+        }
+
+        Node16 current = root;
+
+        while (current.right != null) {
+            current = current.right;
+        }
+
+        System.out.println("Mahasiswa dengan IPK Maksimum:");
+        current.mahasiswa.tampilkanInformasi();
+    }
+
+    public void tampilMahasiswaIPKdiAtas(Node16 node, double ipkBatas) {
+        if (node != null) {
+
+            tampilMahasiswaIPKdiAtas(node.left, ipkBatas);
+
+            if (node.mahasiswa.ipk > ipkBatas) {
+                node.mahasiswa.tampilkanInformasi();
+                System.out.println();
+            }
+
+            tampilMahasiswaIPKdiAtas(node.right, ipkBatas);
+        }
+    }
     
 }

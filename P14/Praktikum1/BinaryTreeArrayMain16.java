@@ -17,5 +17,8 @@ public class BinaryTreeArrayMain16 {
         bta.populateData(dataMahasiswas, idxLast);
         System.out.println("\nInorder Traversal Mahasiswa: ");
         bta.traverseInOrder(0);
+
+        System.out.println("Pre Order Traversal");
+        bta.traversePreOrder(0);
     }
 }
