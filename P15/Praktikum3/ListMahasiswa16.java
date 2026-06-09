@@ -3,6 +3,8 @@ package P15.Praktikum3;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Collections;
+import java.util.Comparator;
 
 public class ListMahasiswa16 {
     List<Mahasiswa16> mahasiswas = new ArrayList<>();
@@ -21,14 +23,12 @@ public class ListMahasiswa16 {
             System.out.println("" + mhs.toString());
         });
     }
-    int linearSearch(String nim) {
-        for (int i = 0; i < mahasiswas.size(); i++) {
-            if (nim.equals(mahasiswas.get(i).nim)) {
-                return i;
-            }
-        }
-        return -1;
+    public int binarySearch(String nim) {
+        Collections.sort(mahasiswas, Comparator.comparing(m -> m.nim));
+        Mahasiswa16 key = new Mahasiswa16(nim, "", "");
+        return Collections.binarySearch(mahasiswas, key, Comparator.comparing(m -> m.nim));
     }
+
     public static void main(String[] args) {
         ListMahasiswa16 lm = new ListMahasiswa16();
         Mahasiswa16 m = new Mahasiswa16("201234", "Noureen", "021xx1");
@@ -37,7 +37,7 @@ public class ListMahasiswa16 {
 
         lm.tambah(m, m1, m2);
         lm.tampil();
-        lm.update(lm.linearSearch("201235"), new Mahasiswa16("201235", "Akhleema Lela", "021xx2"));
+        lm.update(lm.binarySearch("201235"), new Mahasiswa16("201235", "Akhleema Lela", "021xx2"));
         System.out.println("");
         lm.tampil();
     }
