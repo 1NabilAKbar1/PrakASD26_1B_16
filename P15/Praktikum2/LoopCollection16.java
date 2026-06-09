@@ -11,7 +11,8 @@ public class LoopCollection16 {
         fruits.add("Watermelon");
         fruits.add("Leci");
         fruits.push("Salak");
-
+        fruits.set(fruits.size() - 1, "Strawberry");
+        
         for (String fruit : fruits) {
             System.out.printf("%s ", fruit);
         }
@@ -33,6 +34,5 @@ public class LoopCollection16 {
         for (int i = 0; i < fruits.size(); i++) {
             System.out.printf("%s ", fruits.get(i));
         }
-        fruits.set(fruits.size() - 1 , "Strawberry");
     }
 }
