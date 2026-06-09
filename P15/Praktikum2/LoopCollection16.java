@@ -2,11 +2,10 @@ package P15.Praktikum2;
 
 import java.util.Iterator;
 import java.util.Stack;
-import java.util.List;
 
 public class LoopCollection16 {
     public static void main(String[] args) {
-        List<String> fruits = new Stack<>();
+        Stack<String> fruits = new Stack<>();
         fruits.push("Banana");
         fruits.add("Orange");
         fruits.add("Watermelon");
@@ -34,5 +33,6 @@ public class LoopCollection16 {
         for (int i = 0; i < fruits.size(); i++) {
             System.out.printf("%s ", fruits.get(i));
         }
+        fruits.set(fruits.size() - 1 , "Strawberry");
     }
 }
