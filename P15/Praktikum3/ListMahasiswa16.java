@@ -28,6 +28,12 @@ public class ListMahasiswa16 {
         Mahasiswa16 key = new Mahasiswa16(nim, "", "");
         return Collections.binarySearch(mahasiswas, key, Comparator.comparing(m -> m.nim));
     }
+    public void sortAscending() {
+        Collections.sort(mahasiswas, Comparator.comparing(m -> m.nim));
+    }
+    public void sortDescending() {
+        Collections.sort(mahasiswas, Comparator.comparing((Mahasiswa16 m) -> m.nim).reversed());
+    }      
 
     public static void main(String[] args) {
         ListMahasiswa16 lm = new ListMahasiswa16();
@@ -39,6 +45,14 @@ public class ListMahasiswa16 {
         lm.tampil();
         lm.update(lm.binarySearch("201235"), new Mahasiswa16("201235", "Akhleema Lela", "021xx2"));
         System.out.println("");
+        lm.tampil();
+        
+        System.out.println("\nSorting Ascending");
+        lm.sortAscending();
+        lm.tampil();
+
+        System.out.println("\nSorting Descending");
+        lm.sortDescending();
         lm.tampil();
     }
 }
